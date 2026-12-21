@@ -1,3 +1,5 @@
-version=6.0.4
+version=6.0.5
 url=https://pan.quark.cn/s/0dc6c25e417b
-note=修复客户机读不出分卷的问题
+filelite=https://github.com/qq7228118/ym-ver/releases/download/v6.0.5/ym-installer-lite.exe
+filefull=https://github.com/qq7228118/ym-ver/releases/download/v6.0.5/ym-installer-full.exe
+note=修复客户机读不出分卷的问题，建议更新
