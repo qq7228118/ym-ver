@@ -1,3 +1,5 @@
 version=6.0.6
 url=https://pan.quark.cn/s/0dc6c25e417b
 note=更新检测改用国内加速线路，修复部分网络下检测不到更新
+filelite=https://github.com/qq7228118/ym-ver/releases/download/v6.0.6/ym-installer-lite.exe
+filefull=https://github.com/qq7228118/ym-ver/releases/download/v6.0.6/ym-installer-full.exe
